@@ -1,0 +1,46 @@
+README 
+
+Question 1
+
+Requirements:
+    - Python 3
+    - PyOpenGL
+    - pygame
+
+Install dependencies:
+    pip install PyOpenGL PyOpenGL_accelerate pygame
+
+How to run:
+python q1_display.py
+
+Controls:
+   - Press SPACE to cycle between the models 
+
+Notes:
+    - The camera is positioned to ensure it is outside the model.
+    - Only one model is displayed at a time.
+
+Question 2
+
+Key Actions for Q2
+A -	Move Left (-X)
+D -	Move Right (+X)
+W -	Move Up (+Y)
+S -	Move Down (-Y)
+Q -	Move Back (-Z)
+E -	Move Forward (+Z)
+
+Question 3
+C - Toggle colour ON/OFF
+
+Question  4
+T- Toggle between the wireframe, coloured shape and textured shape
+
+
+Question 5
+T - Cycle rendering modes:
+    Wireframe → Coloured → Textured → Tinted
+
+Tinted Mode:
+Combines texture mapping with per-face colouring.
+Each surface is tinted using the same colour scheme as Question 3.
